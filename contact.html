@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Contact — Complete Roofing Services, Wellington</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <div
+                class="header-inner wrap"
+                style="padding-left: 0; padding-right: 0"
+            >
+                <a href="index.html" class="logo">
+                    <span class="logo-plate">
+                        <img
+                            src="images/logo_right.png"
+                            alt="Complete Roofing Services (Wgtn) Ltd logo"
+                            height="34"
+                        />
+                    </span>
+                    <span class="sub-wrap">
+                        <span class="sub">WELLINGTON · EST. 36+ YRS</span>
+                    </span>
+                </a>
+                <nav aria-label="Primary">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="contact.html" class="active">Contact</a>
+                </nav>
+                <div class="header-cta">
+                    <div class="phone-mono">
+                        0800 476 638<small>Free written quote</small>
+                    </div>
+                    <a href="contact.html#quote-form" class="btn ghost"
+                        >Get a Quote</a
+                    >
+                </div>
+                <button class="menu-toggle" aria-label="Menu">☰</button>
+            </div>
+        </header>
+
+        <div class="corrugated-divider" role="presentation"></div>
+
+        <main id="top">
+            <section class="page-hero">
+                <div class="wrap">
+                    <div class="breadcrumb">
+                        <a href="index.html">Home</a> / Contact
+                    </div>
+                    <div class="eyebrow">FREE, NO-OBLIGATION QUOTE</div>
+                    <h1>Get your written quote.</h1>
+                    <p class="lede">
+                        Call, text, or fill out the form below with your roof
+                        details. A licensed roofer will get back to you to
+                        arrange a free on-site assessment where needed.
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <div class="wrap contact-grid">
+                    <div class="contact-info">
+                        <div class="block">
+                            <h3>Phone</h3>
+                            <div class="big">0800 476 638</div>
+                            <p>Free call, Monday &ndash; Friday</p>
+                        </div>
+                        <div class="block">
+                            <h3>Mobile / Text</h3>
+                            <div class="big">021 808 032</div>
+                            <p>
+                                For site photos or quick questions outside
+                                office hours
+                            </p>
+                        </div>
+                        <div class="block">
+                            <h3>Office Hours</h3>
+                            <div class="hours-row">
+                                <span>Monday &ndash; Friday</span
+                                ><span>7:30am &ndash; 5:00pm</span>
+                            </div>
+                            <div class="hours-row">
+                                <span>Saturday</span><span>By arrangement</span>
+                            </div>
+                            <div class="hours-row">
+                                <span>Sunday</span><span>Closed</span>
+                            </div>
+                        </div>
+                        <div class="block">
+                            <h3>Coverage</h3>
+                            <div class="regions-wrap">
+                                <span class="region-tag">Wellington</span>
+                                <span class="region-tag">Porirua</span>
+                                <span class="region-tag">Hutt Valley</span>
+                                <span class="region-tag">Kapiti Coast</span>
+                                <span class="region-tag">Wairarapa</span>
+                                <span class="region-tag">Horowhenua</span>
+                            </div>
+                        </div>
+                        <div class="block">
+                            <h3>Licensed &amp; Certified</h3>
+                            <div class="cert-row">
+                                <span
+                                    class="cert-pill mono"
+                                    style="
+                                        border-color: var(--fog-2);
+                                        color: var(--ink);
+                                    "
+                                    >LBP</span
+                                >
+                                <span
+                                    class="cert-pill mono"
+                                    style="
+                                        border-color: var(--fog-2);
+                                        color: var(--ink);
+                                    "
+                                    >RANZ</span
+                                >
+                                <span
+                                    class="cert-pill mono"
+                                    style="
+                                        border-color: var(--fog-2);
+                                        color: var(--ink);
+                                    "
+                                    >HazardCo</span
+                                >
+                            </div>
+                        </div>
+                    </div>
+
+                    <form
+                        class="contact-form"
+                        id="quote-form"
+                        onsubmit="return false;"
+                    >
+                        <div class="section-head" style="margin-bottom: 28px">
+                            <div class="eyebrow">REQUEST A QUOTE</div>
+                            <h2 style="font-size: 28px">
+                                Tell us about your roof
+                            </h2>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="name">Full Name</label>
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="Jane Smith"
+                                    required
+                                />
+                            </div>
+                            <div class="form-field">
+                                <label for="phone">Phone</label>
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="021 000 0000"
+                                    required
+                                />
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="suburb">Suburb</label>
+                                <input
+                                    type="text"
+                                    id="suburb"
+                                    name="suburb"
+                                    placeholder="Tawa, Porirua..."
+                                />
+                            </div>
+                            <div class="form-field">
+                                <label for="service">Service Needed</label>
+                                <select id="service" name="service">
+                                    <option>New Roof</option>
+                                    <option>Re-Roofing</option>
+                                    <option>Scaffolding</option>
+                                    <option>Consultation</option>
+                                    <option>Insulation</option>
+                                    <option>Spouting &amp; Guttering</option>
+                                    <option>
+                                        Not sure &ndash; need advice
+                                    </option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-field full">
+                                <label for="message"
+                                    >Tell us about the job</label
+                                >
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    placeholder="Roof type, age, and what's prompting the enquiry (leak, age, renovation, etc.)"
+                                ></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn form-submit">
+                            Request Free Written Quote
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <div class="corrugated-divider" role="presentation"></div>
+
+            <section class="cta-band" style="padding: 56px 0">
+                <div class="wrap cta-inner">
+                    <h2>Prefer to talk it through first?</h2>
+                    <div
+                        style="
+                            display: flex;
+                            gap: 24px;
+                            align-items: center;
+                            flex-wrap: wrap;
+                        "
+                    >
+                        <div class="cta-phone">
+                            0800 476 638<small>or txt/mobile 021 808 032</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="wrap">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h4>Complete Roofing Services (Wgtn) Ltd</h4>
+                        <p>
+                            NZ owned and operated, family-run roofing company
+                            serving greater Wellington for 36+ years. Directed
+                            by Danny Tafeamaalii.
+                        </p>
+                        <div class="cert-row">
+                            <span class="cert-pill mono">LBP</span>
+                            <span class="cert-pill mono">RANZ</span>
+                            <span class="cert-pill mono">HazardCo</span>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Services</h4>
+                        <a href="services.html#new-roofs">New Roofs</a>
+                        <a href="services.html#re-roofing">Re-Roofing</a>
+                        <a href="services.html#scaffolding">Scaffolding</a>
+                        <a href="services.html#insulation">Insulation</a>
+                        <a href="services.html#spouting"
+                            >Spouting &amp; Guttering</a
+                        >
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="about.html">About Us</a>
+                        <a href="about.html#credentials"
+                            >Licences &amp; Certifications</a
+                        >
+                        <a href="index.html#regions">Coverage Areas</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Contact</h4>
+                        <a href="tel:0800476638">0800 476 638</a>
+                        <a href="tel:021808032">Mobile/Text 021 808 032</a>
+                        <a href="contact.html#quote-form"
+                            >Request a written quote</a
+                        >
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <span>© 2026 Complete Roofing Services (Wgtn) Ltd</span>
+                    <span
+                        >Licensed Building Practitioner · Worksafe NZ Code of
+                        Practice</span
+                    >
+                </div>
+            </div>
+        </footer>
+        <script src="script.js" defer></script>
+    </body>
+</html>
